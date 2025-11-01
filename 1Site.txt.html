@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Alcance | Terapias Domiciliares em TEA</title>
+<style>
+  :root {
+    --nav-bg: #2c0e2a;
+    --nav-divider: #4b2146;
+    --nav-text: #f2e6f4;
+    --nav-hover: #ffd166;
+    --nav-height: 64px;
+  }
+
+  body {
+    margin: 0;
+    font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    background: #f8fafc;
+    color: #333;
+    line-height: 1.6;
+  }
+
+  /* LOGO HEADER */
+  .logo-header {
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 0;
+    border-bottom: 1px solid #eee;
+    gap: 40px;
+    text-align: center;
+    flex-wrap: wrap;
+  }
+
+  .logo-header img {
+    height: 90px;
+    width: auto;
+  }
+
+  .logo-header .atendimento {
+    font-size: 0.95rem;
+    color: #333;
+    text-align: left;
+    line-height: 1.4;
+  }
+
+  .logo-header .atendimento strong {
+    color: var(--nav-bg);
+  }
+
+  /* HERO SECTION */
+  header {
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    color: #fff;
+  }
+
+  .hero-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+  }
+
+  .hero-bg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 30%;
+    filter: brightness(60%);
+  }
+
+  header .content {
+    position: relative;
+    padding: 180px 20px 140px;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  header h1 {
+    margin: 0 0 12px;
+    font-size: 2.4rem;
+    font-weight: 700;
+  }
+
+  header p {
+    margin: 0 0 28px;
+    font-size: 1.05rem;
+  }
+
+  header a.cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    background: var(--nav-bg);
+    color: #fff;
+    padding: 14px 36px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background .3s, transform .3s;
+  }
+
+  header a.cta:hover {
+    background: #431542;
+    transform: scale(1.05);
+  }
+
+  header a.cta svg {
+    width: 22px;
+    height: 22px;
+    fill: #fff;
+  }
+
+  /* NAV */
+  nav {
+    background: var(--nav-bg);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.12);
+  }
+
+  nav .nav-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    height: var(--nav-height);
+    padding: 0 10px;
+  }
+
+  nav ul {
+    list-style: none;
+    display: flex;
+    gap: 6px;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+  }
+
+  nav li {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    border-left: 1px solid var(--nav-divider);
+  }
+
+  nav li:first-child {
+    border-left: none;
+  }
+
+  nav a {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    padding: 0 26px;
+    color: var(--nav-text);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1rem;
+    transition: color .18s ease, background .18s ease;
+  }
+
+  nav a:hover {
+    color: var(--nav-hover);
+  }
+
+  /* SEÇÕES */
+  section {
+    padding: 60px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+
+  section h2 {
+    text-align: center;
+    color: var(--nav-bg);
+    margin-bottom: 18px;
+    font-weight: 700;
+  }
+
+  section p {
+    text-align: center;
+    margin-bottom: 24px;
+  }
+
+  ul.benef {
+    max-width: 820px;
+    margin: 0 auto;
+    padding-left: 18px;
+  }
+
+  ul.benef li {
+    margin-bottom: 12px;
+  }
+
+  /* FOOTER */
+  footer {
+    background: var(--nav-bg);
+    color: #fff;
+    text-align: center;
+    padding: 36px 20px;
+    margin-top: 40px;
+  }
+
+  @media (max-width: 900px) {
+    .logo-header {
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .logo-header img {
+      height: 70px;
+    }
+
+    header .content {
+      padding: 140px 18px 100px;
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+    }
+  }
+
+  @media (max-width: 600px) {
+    header .content {
+      padding: 100px 12px 80px;
+    }
+  }
+</style>
+</head>
+<body>
+
+  <!-- LOGO SUPERIOR -->
+  <div class="logo-header">
+    <img src="C:/Users/aridi/OneDrive/Documentos/MAILTON LIMA/IMPACTA/DIGITAL GROWTH & AI-DRIVEN MARKETING/Alcance_1.jpg" alt="Logo Alcance">
+    <div class="atendimento">
+      Atendimento em:<br>
+      <strong>Campinas, Hortolândia, Jundiaí e Várzea Paulista - SP</strong>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <header id="home">
+    <div class="hero-bg">
+      <img src="C:/Users/aridi/OneDrive/Documentos/MAILTON LIMA/IMPACTA/DIGITAL GROWTH & AI-DRIVEN MARKETING/Alcance_2.jpg" alt="Mãe e criança sorrindo">
+    </div>
+    <div class="content">
+      <h1>O cuidado que seu filho merece, no conforto do seu lar</h1>
+      <p>Profissionais especializados em autismo levando acolhimento, evolução e segurança até sua casa.</p>
+      <a class="cta" href="https://wa.me/5511989135193?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20o%20atendimento%20domiciliar%20para%20crianças%20com%20autismo." target="_blank">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><path d="M16 2C8.28 2 2 8.28 2 16c0 2.49.66 4.91 1.91 7.05L2 30l7.13-1.87A13.96 13.96 0 0 0 16 30c7.72 0 14-6.28 14-14S23.72 2 16 2zm0 25c-2.3 0-4.54-.63-6.51-1.84l-.47-.28-4.21 1.11 1.13-4.09-.27-.48A11.94 11.94 0 0 1 4 16C4 9.38 9.38 4 16 4s12 5.38 12 12-5.38 12-12 12zm6.44-8.22c-.36-.18-2.13-1.05-2.46-1.17-.33-.12-.57-.18-.81.18-.24.36-.93 1.17-1.14 1.41-.21.24-.42.27-.78.09-.36-.18-1.52-.56-2.9-1.79-1.07-.95-1.79-2.12-2.01-2.48-.21-.36-.02-.55.16-.73.17-.17.39-.45.57-.68.18-.24.24-.36.36-.6.12-.24.06-.45-.03-.63-.09-.18-.81-1.95-1.11-2.67-.3-.72-.6-.62-.81-.63-.21-.01-.45-.01-.69-.01s-.63.09-.96.45c-.33.36-1.27 1.24-1.27 3.02s1.3 3.5 1.49 3.74c.18.24 2.56 3.91 6.22 5.48.87.38 1.55.6 2.09.77.88.28 1.68.24 2.31.15.7-.1 2.13-.87 2.43-1.71.3-.84.3-1.56.21-1.71-.09-.15-.33-.24-.69-.42z"/></svg>
+        Agendar Atendimento Domiciliar
+      </a>
+    </div>
+  </header>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-inner">
+      <ul>
+        <li><a href="#home">Página inicial</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#equipe">Equipe</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#convenios">Convênios</a></li>
+        <li><a href="#unidades">Unidades</a></li>
+        <li><a href="#contato">Contato</a></li>
+        <li><a href="#blog">Blog</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- SEÇÕES -->
+  <section id="introducao">
+    <h2>Sabemos o quanto é desafiador equilibrar tudo</h2>
+    <p>Entre trabalho, casa e terapias, a rotina pode ser exaustiva. A Alcance entende essa realidade e oferece uma forma mais leve e eficaz de cuidar — com empatia, segurança e resultados reais.</p>
+  </section>
+
+  <section id="beneficios">
+    <h2>Por que escolher o atendimento domiciliar da Alcance?</h2>
+    <ul class="benef">
+      <li><strong>🧠 Equipe Multidisciplinar:</strong> psicólogas, fonoaudiólogas, terapeutas ocupacionais e psicopedagogas trabalhando juntas pelo desenvolvimento do seu filho.</li>
+      <li><strong>❤️ Abordagem Humanizada:</strong> cada sessão é feita com empatia, paciência e estímulos adequados à criança.</li>
+      <li><strong>📊 Acompanhamento Contínuo:</strong> relatórios mensais e evolução mensurável para que você acompanhe cada progresso.</li>
+      <li><strong>🏡 Mais Tempo em Família:</strong> sem deslocamentos e com mais qualidade de vida para todos.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>© 2025 Alcance | Terapias Domiciliares em TEA</p>
+  </footer>
+
+</body>
+</html>
